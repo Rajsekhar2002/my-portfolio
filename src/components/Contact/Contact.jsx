@@ -23,10 +23,10 @@ const Contact = () => {
     // Send form data using EmailJS
     emailjs
       .sendForm(
-        "service_gu31ajw",        // EmailJS Service ID
-        "template_aah8zw1",       // EmailJS Template ID
+        "service_vxfvo3i",        // EmailJS Service ID
+        "template_ab62gvk",       // EmailJS Template ID
         form.current,             // Form reference
-        "rzgdGz3N5X4il20EQ"       // EmailJS Public Key
+        "AzuyRep-olLjT_MP5"       // EmailJS Public Key
       )
       .then(
         () => {
